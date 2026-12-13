@@ -34,8 +34,6 @@ tacz/<枪包>/
 }
 ```
 
-上面的 JSON 仅演示字段位置。实际文件中应保留合法的 TaCZ 字段和值。
-
 ## 枪械 data 扩展
 
 枪械扩展放在 `data/<namespace>/data/guns/<枪械>.json` 的 `taczfixes` 对象内。省略的字段通常使用模组配置中的默认值。
