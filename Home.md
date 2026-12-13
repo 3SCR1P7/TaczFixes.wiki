@@ -29,13 +29,3 @@ tacz/<枪包>/
     ├── hud/<页面>.html
     └── camo/<着色器>.glsl
 ```
-
-```json
-{
-  "ammo_amount": 30,
-  "taczfixes": {
-    "fire_noise": 30,
-    "bullet_penetration": 1.0
-  }
-}
-```
