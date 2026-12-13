@@ -29,3 +29,16 @@ tacz/<枪包>/
     ├── hud/<页面>.html
     └── camo/<着色器>.glsl
 ```
+
+### 槽位适配器 data
+
+可在 `data/<namespace>/data/slot_adapters/<适配器>.json` 为 TaCZ 槽位适配器声明原生配件 modifier。文件结构使用 TaCZ 原生 `AttachmentData` 格式，不包 `taczfixes` 对象。适配器被选中且对应槽位装有配件时，modifier 才会应用。
+
+```json
+{
+  "modifier": {
+    "damage": { "addend": 1.0 },
+    "armor_ignore": { "addend": 0.05 }
+  }
+}
+```
