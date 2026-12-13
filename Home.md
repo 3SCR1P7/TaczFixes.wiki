@@ -30,44 +30,6 @@ tacz/<枪包>/
     └── camo/<着色器>.glsl
 ```
 
-### 槽位适配器 data
-
-可在 `data/<namespace>/data/slot_adapters/<适配器>.json` 为 TaCZ 槽位适配器声明原生配件 modifier。文件结构使用 TaCZ 原生 `AttachmentData` 格式，不包 `taczfixes` 对象。适配器被选中且对应槽位装有配件时，modifier 才会应用。
-
-```json
-{
-  "modifier": {
-    "damage": { "addend": 1.0 },
-    "armor_ignore": { "addend": 0.05 }
-  }
-}
-```
-
-## 枪械工作台电量与配方
-
-枪械工作台方块 data 可在 `taczfixes` 中配置自动合成电量与时间。
-
-```json
-"taczfixes": {
-  "power_max": 100000,
-  "consumption": 100,
-  "time_base": 0.0,
-  "time_per_type": 0.25,
-  "time_per_item": 0.05,
-  "cooldown": 0.1
-}
-```
-
-在 `tacz:gun_smith_table_crafting` 配方中也可加入 `taczfixes` 块：
-
-| 字段 | 说明 |
-| --- | --- |
-| `consumption_manually` | 手动合成所需 FE，不足时不能合成 |
-| `consumption_auto` | 自动合成额外 FE/t，不足时暂停并保留进度 |
-| `crafting_time` | 合成时间修正，可为正数或负数 |
-
-示例见 [`example_crafting_data.json`](../example/example_crafting_data.json) 与 [`example_recipe.json`](../example/example_recipe.json)。
-
 ## 枪包依赖声明
 
 枪包 `gunpack.meta.json` 可用 `dependencies` 声明所需模组及 Maven 版本范围：
